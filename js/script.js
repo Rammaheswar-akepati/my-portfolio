@@ -1,3 +1,48 @@
+// Persistent dark/light theme. Dark mode is the default.
+const themeToggle = document.querySelector(".theme-toggle");
+const themeColorMeta = document.querySelector("#theme-color-meta");
+const savedTheme = (() => {
+  try {
+    return localStorage.getItem("ram-portfolio-theme");
+  } catch {
+    return null;
+  }
+})();
+const initialTheme = savedTheme === "light" ? "light" : "dark";
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const isLight = theme === "light";
+  if (themeToggle) {
+    themeToggle.setAttribute(
+      "aria-label",
+      isLight ? "Switch to dark mode" : "Switch to light mode",
+    );
+    themeToggle.setAttribute(
+      "title",
+      isLight ? "Switch to dark mode" : "Switch to light mode",
+    );
+    themeToggle.setAttribute("aria-pressed", String(isLight));
+  }
+  if (themeColorMeta)
+    themeColorMeta.setAttribute("content", isLight ? "#f4f7fb" : "#080d18");
+}
+
+applyTheme(initialTheme);
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const nextTheme =
+      document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(nextTheme);
+    try {
+      localStorage.setItem("ram-portfolio-theme", nextTheme);
+    } catch {
+      /* Theme still works for this page view if storage is unavailable. */
+    }
+  });
+}
+
 // Mobile navigation and small interactive behaviours.
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
