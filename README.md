@@ -11,6 +11,7 @@ Responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
 - Phase 1: Navigation and hero section.
 - Phase 2: About and technical skills.
 - Phase 3: Featured projects section with CSS-built preview illustrations.
+- Phase 4: Education timeline and selected learning/certification entries.
 
 ## Project notes
 CareerForge AI and Smart Gesture Control System are shown as in-progress/academic projects without repository buttons until their public repositories are supplied. GitHub links are included only for the two known repositories. Confirm project descriptions and technologies before publishing.
