@@ -1,18 +1,22 @@
 # Ram Maheswar Reddy Akepati — Portfolio
 
-A responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
+Responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Run locally
-1. Extract the project folder.
-2. Open `index.html` in a browser, or use the VS Code Live Server extension.
-3. Edit content in `index.html`, styles in `css/style.css`, and behaviour in `js/script.js`.
+1. Extract this folder.
+2. Open it in VS Code.
+3. Use Live Server to open `index.html`.
 
-## Current status
-- Phase 1 starter: navigation, responsive hero section, design tokens and section placeholders.
-- Resume PDF is included in `resume/` when supplied.
-- Profile photo and project screenshots can be added later.
+## Current progress
+- Phase 1: Navigation and hero section.
+- Phase 2: About and technical skills.
+- Phase 3: Featured projects section with CSS-built preview illustrations.
+
+## Project notes
+CareerForge AI and Smart Gesture Control System are shown as in-progress/academic projects without repository buttons until their public repositories are supplied. GitHub links are included only for the two known repositories. Confirm project descriptions and technologies before publishing.
 
 ## Before publishing
-- Verify all project repository URLs and descriptions.
-- Add a working contact form endpoint or email service if a web form is required.
-- Test the site on mobile and desktop.
+- Add your profile photo to `images/profile.webp` when ready.
+- Add actual project screenshots if available.
+- Verify repository URLs and project details.
+- Add a working form endpoint if a contact form is introduced.
